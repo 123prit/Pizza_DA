@@ -1,0 +1,9 @@
+In most systems, **admin** and **user** refer to different roles with varying levels of access and control:
+
+- **Admin (Administrator)**: This role has the highest level of privileges. Admins can manage users, configure settings, control access, and oversee the overall functionality of a system. They often handle security, permissions, and advanced configurations.
+  
+- **User**: Regular users have limited access and can interact with the system within the boundaries set by the admins. They typically use the system for its intended purposes, like viewing data, submitting requests, or performing assigned tasks without the ability to alter core settings.
+
+In your case, if you're integrating Power BI dashboards into a web app, an **admin** might set up data sources, manage refresh schedules, and configure access permissions, while **users** would be those viewing and interacting with the reports.
+
+Does that align with what you were asking? Or do you have a more specific scenario in mind?

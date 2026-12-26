@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Pizza Hub</h1>
+        <div class="pizza-menu">
+            <h2>Select Your Pizza</h2>
+            <select id="pizzaType">
+                <option value="Margherita">Margherita - $8</option>
+                <option value="Pepperoni">Pepperoni - $10</option>
+                <option value="Veggie">Veggie - $9</option>
+            </select>
+        </div>
+        <div class="quantity">
+            <h2>Quantity</h2>
+            <input type="number" id="pizzaQty" min="1" value="1">
+        </div>
+        <button onclick="placeOrder()">Order Now</button>
+        <div id="orderSummary"></div>
+    </div>
+
+    <!-- Power BI Buttons -->
+    <a href="http://localhost:5000/openPowerBI">
+        <button>Open Power BI Report</button>
+    </a>
+    <a href="http://localhost:5000/downloadPowerBI">
+        <button>Download Power BI Report</button>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
