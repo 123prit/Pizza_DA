@@ -1,0 +1,1 @@
+Ordering & Analytics Platform PERN Stack & Data Analytics Engineered a full-stack pizza ordering app (PostgreSQL, Express, React, Node.js) with an integrated real-time analytics dashboard tracking order trends for BI reporting.
